@@ -1,89 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="ln7-lan — Full-stack Engineer, Indie Maker, UGC Game Developer, AI">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0B1020"/>
-      <stop offset="0.55" stop-color="#0D1226"/>
-      <stop offset="1" stop-color="#11132B"/>
-    </linearGradient>
-    <linearGradient id="titleGrad" x1="64" y1="80" x2="520" y2="160" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#A78BFA"/>
-      <stop offset="0.5" stop-color="#22D3EE"/>
-      <stop offset="1" stop-color="#F472B6"/>
-    </linearGradient>
-    <linearGradient id="cardStroke" x1="690" y1="54" x2="1138" y2="266" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.55"/>
-      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.25"/>
-      <stop offset="1" stop-color="#F472B6" stop-opacity="0.45"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
-    </pattern>
-    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="70"/>
-    </filter>
-    <clipPath id="clip">
-      <rect width="1200" height="320" rx="28"/>
-    </clipPath>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none" role="img" aria-label="ln7 — 全栈开发工程师 · 独立项目 · UGC 游戏开发">
+  <rect width="1200" height="280" rx="24" fill="#F2EFE7"/>
 
-  <g clip-path="url(#clip)">
-    <rect width="1200" height="320" fill="url(#bg)"/>
-    <rect width="1200" height="320" fill="url(#grid)"/>
+  <!-- left: wordmark -->
+  <text x="72" y="78" fill="#8A857B" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" letter-spacing="4">HELLO, I'M</text>
+  <text x="66" y="176" fill="#141414" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="124" font-weight="900" letter-spacing="-4">ln7</text>
 
-    <!-- ambient glows -->
-    <circle cx="1040" cy="20" r="190" fill="#7C3AED" opacity="0.45" filter="url(#blur)">
-      <animate attributeName="opacity" values="0.35;0.55;0.35" dur="7s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="40" cy="310" r="170" fill="#06B6D4" opacity="0.32" filter="url(#blur)">
-      <animate attributeName="opacity" values="0.24;0.38;0.24" dur="9s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="560" cy="340" r="150" fill="#EC4899" opacity="0.2" filter="url(#blur)"/>
+  <line x1="72" y1="198" x2="612" y2="198" stroke="#141414" stroke-opacity="0.15" stroke-width="1.5"/>
 
-    <!-- left: intro -->
-    <text x="64" y="70" fill="#22D3EE" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="18" letter-spacing="1">$ whoami</text>
-    <rect x="160" y="54" width="10" height="20" fill="#22D3EE">
-      <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
-    </rect>
+  <text x="72" y="234" fill="#2B2A27" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="21" font-weight="600">全栈开发工程师  ·  独立项目  ·  UGC 游戏开发</text>
 
-    <text x="60" y="150" fill="url(#titleGrad)" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="92" font-weight="800" letter-spacing="-1">ln7-lan</text>
+  <!-- divider -->
+  <line x1="700" y1="56" x2="700" y2="224" stroke="#141414" stroke-opacity="0.12" stroke-width="1.5"/>
 
-    <text x="64" y="200" fill="#E2E8F0" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="24" font-weight="600">全栈工程师 · 独立开发者 · UGC 游戏开发</text>
+  <!-- right: flat geometric shapes -->
+  <circle cx="1002" cy="138" r="82" fill="#FF5A36"/>
+  <rect x="884" y="88" width="58" height="138" rx="29" fill="#141414"/>
+  <rect x="1082" y="54" width="28" height="28" rx="6" fill="#3D5AFE"/>
 
-    <text x="64" y="234" fill="#94A3B8" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" letter-spacing="1.1">FULL-STACK ENGINEER  /  INDIE MAKER  /  UGC GAME DEV  /  AI</text>
+  <rect x="868" y="60" width="24" height="4" rx="2" fill="#141414"/>
+  <rect x="878" y="50" width="4" height="24" rx="2" fill="#141414"/>
 
-    <!-- pills -->
-    <g font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#E2E8F0">
-      <rect x="64" y="258" width="104" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/>
-      <text x="116" y="280" text-anchor="middle">Full-stack</text>
-
-      <rect x="180" y="258" width="68" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/>
-      <text x="214" y="280" text-anchor="middle">Indie</text>
-
-      <rect x="260" y="258" width="102" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/>
-      <text x="311" y="280" text-anchor="middle">UGC Games</text>
-
-      <rect x="374" y="258" width="52" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/>
-      <text x="400" y="280" text-anchor="middle">AI</text>
-    </g>
-
-    <!-- right: terminal card -->
-    <rect x="690" y="54" width="448" height="212" rx="18" fill="#0A0F1F" fill-opacity="0.82"/>
-    <rect x="690.5" y="54.5" width="447" height="211" rx="17.5" stroke="url(#cardStroke)"/>
-
-    <circle cx="718" cy="78" r="5.5" fill="#F87171"/>
-    <circle cx="738" cy="78" r="5.5" fill="#FBBF24"/>
-    <circle cx="758" cy="78" r="5.5" fill="#34D399"/>
-    <text x="778" y="83" fill="#64748B" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="13">lan.config.ts</text>
-    <line x1="710" y1="98" x2="1118" y2="98" stroke="#FFFFFF" stroke-opacity="0.08"/>
-
-    <g font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="14" xml:space="preserve">
-      <text x="716" y="134"><tspan fill="#C084FC">const</tspan><tspan fill="#E2E8F0"> lan </tspan><tspan fill="#94A3B8">= {</tspan></text>
-      <text x="716" y="160"><tspan fill="#7DD3FC">  role</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#86EFAC">"Full-stack Engineer"</tspan><tspan fill="#94A3B8">,</tspan></text>
-      <text x="716" y="186"><tspan fill="#7DD3FC">  making</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#86EFAC">"indie"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#86EFAC">"UGC games"</tspan><tspan fill="#94A3B8">],</tspan></text>
-      <text x="716" y="212"><tspan fill="#7DD3FC">  withAI</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FDE68A">"ideas -&gt; reality"</tspan><tspan fill="#94A3B8">,</tspan></text>
-      <text x="716" y="238"><tspan fill="#94A3B8">};  </tspan><tspan fill="#64748B" font-size="13" font-style="italic">// stay curious, keep building</tspan></text>
-    </g>
-  </g>
-
-  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="27.25" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/>
+  <circle cx="1092" cy="212" r="3.5" fill="#141414" fill-opacity="0.28"/>
+  <circle cx="1106" cy="212" r="3.5" fill="#141414" fill-opacity="0.28"/>
+  <circle cx="1120" cy="212" r="3.5" fill="#141414" fill-opacity="0.28"/>
 </svg>
