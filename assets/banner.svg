@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="ln7-lan — Full-stack Developer, Tech Lover, Gamer, AI Explorer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="ln7-lan — Full-stack Engineer, Indie Maker, UGC Game Developer, AI">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#0B1020"/>
@@ -47,9 +47,9 @@
 
     <text x="60" y="150" fill="url(#titleGrad)" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="92" font-weight="800" letter-spacing="-1">ln7-lan</text>
 
-    <text x="64" y="200" fill="#E2E8F0" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="24" font-weight="600">全栈开发者 · 热爱技术与游戏 · 正在拥抱 AI</text>
+    <text x="64" y="200" fill="#E2E8F0" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="24" font-weight="600">全栈工程师 · 独立开发者 · UGC 游戏开发</text>
 
-    <text x="64" y="234" fill="#94A3B8" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" letter-spacing="1.2">FULL-STACK DEVELOPER  /  TECH LOVER  /  GAMER  /  AI EXPLORER</text>
+    <text x="64" y="234" fill="#94A3B8" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" letter-spacing="1.1">FULL-STACK ENGINEER  /  INDIE MAKER  /  UGC GAME DEV  /  AI</text>
 
     <!-- pills -->
     <g font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#E2E8F0">
@@ -57,13 +57,13 @@
       <text x="116" y="280" text-anchor="middle">Full-stack</text>
 
       <rect x="180" y="258" width="68" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/>
-      <text x="214" y="280" text-anchor="middle">Tech</text>
+      <text x="214" y="280" text-anchor="middle">Indie</text>
 
-      <rect x="260" y="258" width="78" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/>
-      <text x="299" y="280" text-anchor="middle">Games</text>
+      <rect x="260" y="258" width="102" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="311" y="280" text-anchor="middle">UGC Games</text>
 
-      <rect x="350" y="258" width="52" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/>
-      <text x="376" y="280" text-anchor="middle">AI</text>
+      <rect x="374" y="258" width="52" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="400" y="280" text-anchor="middle">AI</text>
     </g>
 
     <!-- right: terminal card -->
@@ -76,12 +76,12 @@
     <text x="778" y="83" fill="#64748B" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="13">lan.config.ts</text>
     <line x1="710" y1="98" x2="1118" y2="98" stroke="#FFFFFF" stroke-opacity="0.08"/>
 
-    <g font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="15" xml:space="preserve">
+    <g font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="14" xml:space="preserve">
       <text x="716" y="134"><tspan fill="#C084FC">const</tspan><tspan fill="#E2E8F0"> lan </tspan><tspan fill="#94A3B8">= {</tspan></text>
-      <text x="716" y="162"><tspan fill="#7DD3FC">  role</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#86EFAC">"Full-stack Developer"</tspan><tspan fill="#94A3B8">,</tspan></text>
-      <text x="716" y="190"><tspan fill="#7DD3FC">  loves</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#86EFAC">"tech"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#86EFAC">"games"</tspan><tspan fill="#94A3B8">],</tspan></text>
-      <text x="716" y="218"><tspan fill="#7DD3FC">  learning</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FDE68A">"AI &amp; Agents"</tspan><tspan fill="#94A3B8">,</tspan></text>
-      <text x="716" y="246"><tspan fill="#94A3B8">};  </tspan><tspan fill="#64748B" font-size="13" font-style="italic">// stay curious, keep building</tspan></text>
+      <text x="716" y="160"><tspan fill="#7DD3FC">  role</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#86EFAC">"Full-stack Engineer"</tspan><tspan fill="#94A3B8">,</tspan></text>
+      <text x="716" y="186"><tspan fill="#7DD3FC">  making</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#86EFAC">"indie"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#86EFAC">"UGC games"</tspan><tspan fill="#94A3B8">],</tspan></text>
+      <text x="716" y="212"><tspan fill="#7DD3FC">  withAI</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FDE68A">"ideas -&gt; reality"</tspan><tspan fill="#94A3B8">,</tspan></text>
+      <text x="716" y="238"><tspan fill="#94A3B8">};  </tspan><tspan fill="#64748B" font-size="13" font-style="italic">// stay curious, keep building</tspan></text>
     </g>
   </g>
 
