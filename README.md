@@ -1,3 +1,3 @@
 ﻿<div align="center">
-  <img src="./assets/banner-minimal.svg" alt="lin7lan banner" width="100%" />
+  <img src="./assets/banner-line.svg" alt="Lin Lan banner" width="100%" />
 </div>
