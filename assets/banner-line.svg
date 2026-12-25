@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none" role="img" aria-label="Lin Lan — 全栈开发工程师 · 独立项目 · UGC 游戏开发">
+  <rect width="1200" height="280" rx="24" fill="#F2EFE7"/>
+
+  <!-- left: wordmark -->
+  <text x="72" y="78" fill="#8A857B" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" letter-spacing="4">HELLO, I AM</text>
+  <text x="66" y="172" fill="#141414" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="112" font-weight="900" letter-spacing="-3">Lin Lan</text>
+
+  <line x1="72" y1="198" x2="612" y2="198" stroke="#141414" stroke-opacity="0.15" stroke-width="1.5"/>
+  <line x1="72" y1="198" x2="132" y2="198" stroke="#FF5A36" stroke-width="3"/>
+
+  <text x="72" y="234" fill="#2B2A27" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="21" font-weight="600">全栈开发工程师  ·  独立项目  ·  UGC 游戏开发</text>
+
+  <!-- divider -->
+  <line x1="700" y1="48" x2="700" y2="232" stroke="#141414" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- right: line-art composition -->
+  <line x1="908" y1="140" x2="1092" y2="140" stroke="#141414" stroke-opacity="0.10" stroke-width="1.5"/>
+  <line x1="1000" y1="42" x2="1000" y2="238" stroke="#141414" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <circle cx="1000" cy="140" r="78" stroke="#FF5A36" stroke-width="6"/>
+  <circle cx="1000" cy="140" r="11" fill="#FF5A36"/>
+
+  <rect x="884" y="84" width="58" height="140" rx="29" fill="#F2EFE7" stroke="#141414" stroke-width="4"/>
+  <rect x="1080" y="52" width="30" height="30" rx="7" fill="#F2EFE7" stroke="#3D5AFE" stroke-width="4"/>
+
+  <line x1="866" y1="60" x2="890" y2="60" stroke="#141414" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="878" y1="48" x2="878" y2="72" stroke="#141414" stroke-width="3.5" stroke-linecap="round"/>
+
+  <circle cx="1092" cy="212" r="3.5" fill="#141414" fill-opacity="0.28"/>
+  <circle cx="1106" cy="212" r="3.5" fill="#141414" fill-opacity="0.28"/>
+  <circle cx="1120" cy="212" r="3.5" fill="#141414" fill-opacity="0.28"/>
+</svg>
